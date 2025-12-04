@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+.env
+*.pyc
+.vscode/
+data/
+models/
+*.pt
+*.h5
+

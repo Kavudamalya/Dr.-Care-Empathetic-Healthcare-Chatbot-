@@ -1,0 +1,20 @@
+{
+  "id": "f7254209-686c-4bbc-afaa-1c31f7fdecd9",
+  "title": "I am feeling anxious",
+  "created_at": "2025-11-19T12:41:44.739025",
+  "updated_at": "2025-11-19T12:44:53.018331",
+  "messages": [
+    {
+      "role": "user",
+      "content": "I am feeling anxious",
+      "emotion": "fear",
+      "emotion_score": 0.9944332242012024,
+      "timestamp": "2025-11-19T12:44:53.018309"
+    },
+    {
+      "role": "assistant",
+      "content": "I can sense you're worried. It's completely normal to feel this way. Let me help ease your concerns.\n\nI'm so sorry to hear that you're feeling anxious. Anxiety can be a really overwhelming and difficult emotion to manage, but there are some things that might help.\n\nFirst, it's essential to acknowledge that your feelings are valid. It's okay to feel anxious, and it doesn't mean that there's anything wrong with you. Many people experience anxiety from time to time, and it's something that can be treated.\n\nHere are a few suggestions that might help:\n\n1. **Take some deep breaths**: When we're feeling anxious, our breathing tends to become shallow and rapid. Consciously taking slow, deep breaths can help calm the body and mind.\n2. **Practice relaxation techniques**: Activities like progressive muscle relaxation, visualization, or mindfulness",
+      "timestamp": "2025-11-19T12:44:53.018325"
+    }
+  ]
+}

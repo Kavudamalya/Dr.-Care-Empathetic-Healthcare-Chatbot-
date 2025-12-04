@@ -1,0 +1,56 @@
+{
+  "id": "fb90d4da-424c-4e89-b235-6f0eb9e0ad8e",
+  "title": "Hi hows going?",
+  "created_at": "2025-11-15T05:14:39.935398",
+  "updated_at": "2025-11-15T05:16:51.648013",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hi hows going?",
+      "emotion": "neutral",
+      "emotion_score": 0.40850457549095154,
+      "timestamp": "2025-11-15T05:15:01.864139"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm doing well, thanks for asking. It's great to have you here. Is there anything on your mind that you'd like to talk about or ask about? I'm here to listen and help if I can.",
+      "timestamp": "2025-11-15T05:15:01.864139"
+    },
+    {
+      "role": "user",
+      "content": "ok but im dying here!!!!",
+      "emotion": "sadness",
+      "emotion_score": 0.4548182487487793,
+      "timestamp": "2025-11-15T05:15:28.347064"
+    },
+    {
+      "role": "assistant",
+      "content": "I can tell you're really struggling. Would you like to talk about what's going on and how I can help? Sometimes sharing what's on your mind can be a big relief. I'm here to listen and offer support if you need it. What's been going on, and how can I assist you?",
+      "timestamp": "2025-11-15T05:15:28.347064"
+    },
+    {
+      "role": "user",
+      "content": "yes i have chills and fever and ithcing",
+      "emotion": "sadness",
+      "emotion_score": 0.7799802422523499,
+      "timestamp": "2025-11-15T05:16:17.206231"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm here to support you. It's okay to feel this way, and we'll address your concerns together.\n\nSorry to hear that you're feeling unwell. Chills, fever, and itching can be symptoms of a variety of illnesses, including the common cold, flu, or even more serious conditions like shingles or eczema.\n\nCan you tell me a bit more about how you're feeling? For example:\n\n* How long have you been experiencing these symptoms?\n* Have you noticed any other symptoms, such as coughing, sore throat, or body aches?\n* Have you had any recent travel or exposure to people who are sick?\n* Do you have any underlying medical conditions or allergies that might be contributing to your symptoms?\n\nThe more information you can provide, the better I'll be able to help you figure out what's going on and how",
+      "timestamp": "2025-11-15T05:16:17.206231"
+    },
+    {
+      "role": "user",
+      "content": "ok ill come back later!!",
+      "emotion": "sadness",
+      "emotion_score": 0.37830984592437744,
+      "timestamp": "2025-11-15T05:16:51.648013"
+    },
+    {
+      "role": "assistant",
+      "content": "It was nice chatting with you, even if it was just a quick hello. Feel free to come back and catch up whenever you'd like. Have a great day!",
+      "timestamp": "2025-11-15T05:16:51.648013"
+    }
+  ]
+}

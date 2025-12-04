@@ -1,0 +1,20 @@
+{
+  "id": "70508db2-afa2-46ac-86f1-979b30907102",
+  "title": "Hi",
+  "created_at": "2025-12-03T10:30:23.617102",
+  "updated_at": "2025-12-03T10:30:43.185133",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hi",
+      "emotion": "neutral",
+      "emotion_score": 0.9316709637641907,
+      "timestamp": "2025-12-03T10:30:43.185116"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello. Is there something I can help you with or would you like to chat?",
+      "timestamp": "2025-12-03T10:30:43.185130"
+    }
+  ]
+}
